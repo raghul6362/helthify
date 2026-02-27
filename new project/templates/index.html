@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharma Risk Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="background-animation"></div>
+
+<div class="card">
+    <h1>Pharma Risk Analyzer</h1>
+    <p class="subtitle">Smart Medication Risk Detection System</p>
+
+    <form action="/predict" method="POST">
+        <div class="input-group">
+            <input type="text" name="name" required>
+            <label>Full Name</label>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <input type="number" name="age" required>
+                <label>Age</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="blood_group" required>
+                <label>Blood Group</label>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <textarea name="daily_activities"></textarea>
+            <label>Daily Activities</label>
+        </div>
+
+        <div class="row">
+            <div class="input-group">
+                <select name="bp_level" required>
+                    <option value="" disabled selected></option>
+                    <option value="Normal">Normal</option>
+                    <option value="High">High</option>
+                    <option value="Low">Low</option>
+                </select>
+                <label>BP Level</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="disease">
+                <label>Existing Disease</label>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <input type="text" name="tablet" required>
+            <label>Tablet Name</label>
+        </div>
+
+        <button type="submit">Analyze Risk</button>
+    </form>
+</div>
+
+</body>
+</html>
